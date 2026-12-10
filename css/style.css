@@ -13,6 +13,7 @@
   --secondary-color: #ffd35c;
   --bg-primary: #ffffff;
   --text-color: #222222;
+  --text-muted: #888888;
   --text-color-two: #ffffff;
   --bg-secondary: #000000;
   --card-background: #f4f4f4;
@@ -36,6 +37,7 @@
   --secondary-color: #ffd35c;
   --bg-primary: #000000;
   --text-color: #ffffff;
+  --text-muted: #bdbdbd;
   --text-color-two: #222222;
   --bg-secondary: #ffffff;
   --card-background: #111111;
@@ -485,4 +487,11 @@ h3 {
     }
   }
   
+}
+
+.timeline-content .experience-tech-stack {
+  display: block;
+  font-style: italic;
+  margin-bottom: 0.5rem;
+  color: var(--text-muted);
 }
